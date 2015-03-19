@@ -13,7 +13,7 @@ You'll need:
 Import synergynet3.1-parent into eclipse as a general (non-Java) project from this repository.  In eclipse go to file > import and select General Projects > Existing Projects.  Find where your checked out project is (it may be in your local git directory) and select it.  Ensure `Search for nested projects` is selected and that `Copy projects into workspace` is un-selected before clicking Finish.
 
 
-## SynergyNet3 - Web Project Setup
+## SynergyNet3.1 - Web Project Setup
 
 After basic project setup you'll need to download and extract the [GWT Version 2.2.0 sdk](http://google-web-toolkit.googlecode.com/files/gwt-2.2.0.zip) to a location on your development machine. You'll then need to set this to be your IDE's default GWT sdk.  In eclipse go to Windows > Preferences then Google > Web Toolkit.  From here click 'Add' then select the folder containing the sdk.  Tick the new entry created to make it the default sdk then press 'OK'.
 
@@ -22,7 +22,7 @@ Before running a web project click the GWT Compile Project button (this should b
 You will need to install OpenFire and and set it up with several users and groups (see the [Example OpenFire Setup page](https://github.com/synergynet/synergynet3.1/wiki/Example-OpenFire-Setup-for-SynergyNet-3.1)).
 
 
-## Running a SynergyNet3 project
+## Running a SynergyNet3.1 project
 
 Before running any applications for the first time run the `SNConfigurationApplication`.  This will allow you to set screen resolution and the parameters that any clients on the device use to connect to the synergynet networking cluster.
 
