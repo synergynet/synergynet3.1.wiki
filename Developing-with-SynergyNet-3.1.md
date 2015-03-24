@@ -43,3 +43,7 @@ To change the hazelcast password use:
 
 If running SynergyNet across several devices the cluster host value should be the address of the device that the !OpenFire service is running on.  For the teacher console (i.e. the web server) ensure the following is in the program arguments:
 `-bindAddress` followed by the ip address of the machine.
+
+### Javadocs
+
+The Java API for this project can be found [here](http://synergynet.github.io/synergynet3.1/javadoc/).
