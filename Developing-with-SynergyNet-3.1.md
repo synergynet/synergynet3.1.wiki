@@ -15,7 +15,7 @@ Import synergynet3.1-parent into eclipse as a general (non-Java) project from th
 
 ## SynergyNet3.1 - Web Project Setup
 
-After basic project setup you'll need to download and extract the [GWT Version 2.2.0 sdk](http://google-web-toolkit.googlecode.com/files/gwt-2.2.0.zip) to a location on your development machine. You'll then need to set this to be your IDE's default GWT sdk.  In eclipse go to Windows > Preferences then Google > Web Toolkit.  From here click 'Add' then select the folder containing the sdk.  Tick the new entry created to make it the default sdk then press 'OK'.
+After basic project setup you'll need to download and extract the [GWT Version 2.6.0 sdk](http://google-web-toolkit.googlecode.com/files/gwt-2.6.0.zip) to a location on your development machine. You'll then need to set this to be your IDE's default GWT sdk.  In eclipse go to Windows > Preferences then Google > Web Toolkit.  From here click 'Add' then select the folder containing the sdk.  Tick the new entry created to make it the default sdk then press 'OK'.
 
 Before running a web project click the GWT Compile Project button (this should be an icon in Eclipse showing a red box with G on it) and compile to ensure the project is up to date and compatible with separate browsers. 
 
