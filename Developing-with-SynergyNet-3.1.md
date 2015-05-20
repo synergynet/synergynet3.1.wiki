@@ -8,7 +8,7 @@ You'll need:
 1. An IDE with the ability to connect to this github repository, such as [Eclipse](http://www.eclipse.org/) (Eclipse IDE for java developers is recommended)
 2. [OpenFire](http://www.igniterealtime.org/projects/openfire) (if you wish to use SynergyNet 3's networking features).
 3. A GWT plugin for your IDE, such as [the GWT plugin for eclipse](https://developers.google.com/eclipse/docs/download) (if you wish to use SynergyNet 3's web-interface features).
-4. A copy of the [GWT Version 2.2.0 sdk](http://google-web-toolkit.googlecode.com/files/gwt-2.2.0.zip)  (if you wish to use SynergyNet 3's web-interface features)
+4. A copy of the [GWT Version 2.6.0 sdk](http://google-web-toolkit.googlecode.com/files/gwt-2.6.0.zip)  (if you wish to use SynergyNet 3's web-interface features)
 
 Import synergynet3.1-parent into eclipse as a general (non-Java) project from this repository.  In eclipse go to file > import and select General Projects > Existing Projects.  Find where your checked out project is (it may be in your local git directory) and select it.  Ensure `Search for nested projects` is selected and that `Copy projects into workspace` is un-selected before clicking Finish.
 
